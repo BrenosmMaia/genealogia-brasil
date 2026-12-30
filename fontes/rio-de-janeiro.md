@@ -21,16 +21,16 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. O recenseamento de 192
 | [Consulta de Nascimentos e Óbitos (CNO), TJRJ](https://www3.tjrj.jus.br/PORTALEXTRAJUDICIAL/CNO) | Registros civis de nascimento e óbito de todo o Estado do Rio de Janeiro a partir de 01/08/2007. Traz cartório (RCPN), livro, folha, termo, data exata do óbito e prenomes dos pais (sobrenomes mascarados), com PDF oficial para baixar | Grátis no navegador, sem cadastro; pede verificação humana (hCaptcha), que é a pessoa quem faz. [Passo a passo abaixo](#tjrj-nascimentos-e-óbitos-a-partir-de-agosto-de-2007) | testado em 29/12/2026: busca de óbito recente no RJ retornou o registro com cartório, livro, folha, termo e PDF baixável |
 
 ### TJRJ: nascimentos e óbitos a partir de agosto de 2007
-Serve para descobrir em qual cartório (RCPN), livro, folha e termo está um óbito ou nascimento recente no Estado do Rio de Janeiro — faixa posterior ao que aparece no FamilySearch.
+Serve para descobrir em qual cartório (RCPN), livro, folha e termo está um óbito recente no Estado do Rio de Janeiro, em anos que quase não aparecem no FamilySearch. **Use para óbito.** Quem nasceu de 2007 em diante quase sempre está vivo, e gente viva não se pesquisa.
 
 1. Abra a [Consulta de Nascimentos e Óbitos (CNO)](https://www3.tjrj.jus.br/PORTALEXTRAJUDICIAL/CNO) no navegador.
-2. Escolha o tipo de ato (**Óbito** ou **Nascimento**) e escreva o nome completo da pessoa.
-3. Resolva a verificação humana (hCaptcha) e clique em pesquisar.
+2. Escolha o tipo de ato, **Óbito**, e escreva o nome completo da pessoa.
+3. A pessoa marca a verificação humana (hCaptcha), e não o Claude. Depois, clique em pesquisar.
 4. Clique na linha do resultado para baixar o PDF com cartório, livro, folha, termo, data do óbito e os prenomes da filiação.
 
 Exemplo inventado: buscando o óbito de Bento Jatobá no RJ, o portal devolve "CAPITAL 01 RCPN, Livro C-999, Folha 42, Termo 123456, óbito em 15/03/2021, pai José *****, mãe Maria *****". Com esses números já dá para pedir a certidão direto no cartório.
 
-*Engana* porque só cobre registros a partir de 01/08/2007 (zero ali não quer dizer que a pessoa não morreu no RJ antes dessa data). Por privacidade, mascara os sobrenomes dos pais e a data de nascimento, e o mesmo registro pode aparecer em duas ou três linhas repetidas, uma delas com campos em branco. Testado em 29/12/2026 em um óbito recente no RJ: retornou três linhas do mesmo ato e o PDF baixou normalmente.
+*Engana* porque só cobre registros a partir de 01/08/2007 (zero ali não quer dizer que a pessoa não morreu no RJ antes dessa data). Por privacidade, mascara os sobrenomes dos pais e a data de nascimento, e o mesmo registro pode aparecer em duas ou três linhas repetidas, uma delas com campos em branco. Testado em 29/12/2026 em um óbito recente no RJ: retornou três linhas do mesmo ato e o PDF baixou normalmente. Dica de [BrenosmMaia](https://github.com/BrenosmMaia), no [PR 455](https://github.com/jotage0410/genealogia-brasil/pull/455).
 
 ### São João da Barra: inventários na busca por texto
 O registro civil e os livros de igreja de São João da Barra não têm índice por nome no FamilySearch. Os inventários da comarca têm outro caminho: estão nas coleções de inventários do Rio de Janeiro (*Probate Records* e *Probate Estate Case Files*, de 1891 a 1946) e entram na busca por texto completo.
